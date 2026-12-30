@@ -55,7 +55,20 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
-    }
+    },
+    "dataDirsVersion": 2,
+    "dataDirs": [
+      {
+        "id": "opencode-palette-custom-themes",
+        "root": "dshHome",
+        "path": "opencode-palette",
+        "role": "config",
+        "label": {
+          "zh": "OpenCode 调色板自定义主题",
+          "en": "OpenCode Palette custom themes"
+        }
+      }
+    ]
   },
   "license": "MIT"
 }
